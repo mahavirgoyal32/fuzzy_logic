@@ -1,0 +1,13 @@
+id,name_a,name_b,label,pred,error_type,score,category
+16,Muhammad Ali,Mohammed Ali,1,0,false_negative,0.8500,transliteration
+20,Lakshmi Narayan,Laxmi Narayan,1,0,false_negative,0.8500,transliteration
+22,Abdul Kareem,Abdul Karim,1,0,false_negative,0.8756,transliteration
+24,Ganesh Iyar,Ganesh Iyer,1,0,false_negative,0.8667,transliteration
+45,DeepikaPadukone,Deepika Padukone,1,0,false_negative,0.8933,casing_spacing
+52,Sanju Samson,Sanjay Samson,1,0,false_negative,0.8933,nickname
+88,Ramesh Babu,Rakesh Babu,0,1,false_positive,0.9111,hard_negative_near_duplicate
+91,Krishna Kumar,Kishan Kumar,0,1,false_positive,0.9071,hard_negative_sibling
+107,Gauri Shankar,Gowri Shankar,1,0,false_negative,0.8500,transliteration
+114,Devendra Fadnavis,Devendra Phadnavis,1,0,false_negative,0.8843,transliteration
+115,Uddhav Thackeray,Uddhav Thakre,1,0,false_negative,0.8833,transliteration
+122,Sania Mirza,Sana Mirza,0,1,false_positive,0.9533,hard_negative_near_duplicate

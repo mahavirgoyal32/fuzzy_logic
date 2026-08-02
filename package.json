@@ -1,0 +1,12 @@
+{
+  "name": "kyc-name-matching",
+  "version": "1.0.0",
+  "description": "Name matching across Indian identity documents — 4 from-scratch algorithms, curated dataset, evaluation harness.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "dataset": "node generateDataset.js",
+    "evaluate": "node evaluate.js",
+    "test": "node --test"
+  }
+}
