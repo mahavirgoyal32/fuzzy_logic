@@ -1,125 +1,125 @@
-id,name_a,name_b,label,category
-1,S. Kumar,Suresh Kumar,1,initials_vs_expanded
-2,R. K. Sharma,Rajesh Kumar Sharma,1,initials_vs_expanded
-3,A. Gupta,Anil Gupta,1,initials_vs_expanded
-4,P V Narasimha Rao,P. V. Narasimha Rao,1,initials_vs_expanded
-5,M. S. Dhoni,Mahendra Singh Dhoni,1,initials_vs_expanded
-6,K. Chandrasekhar,Kalvakuntla Chandrasekhar,1,initials_vs_expanded
-7,B R Ambedkar,Bhimrao Ramji Ambedkar,1,initials_vs_expanded
-8,T. Natarajan,Thangarasu Natarajan,1,initials_vs_expanded
-9,Sharma Rajesh,Rajesh Sharma,1,surname_first_order
-10,Reddy Sunil Kumar,Sunil Kumar Reddy,1,surname_first_order
-11,Iyer Lakshmi,Lakshmi Iyer,1,surname_first_order
-12,Patel Amit,Amit Patel,1,surname_first_order
-13,Nair Priya,Priya Nair,1,surname_first_order
-14,Gupta Rahul Kumar,Rahul Kumar Gupta,1,surname_first_order
-15,Mohammed Iqbal,Mohammad Iqbal,1,transliteration
-16,Muhammad Ali,Mohammed Ali,1,transliteration
-17,Mohammad Farhan,Muhammad Farhan,1,transliteration
-18,Syed Abdul Rahman,Sayed Abdul Rehman,1,transliteration
-19,Krishna Murthy,Krishnamurthy,1,transliteration
-20,Lakshmi Narayan,Laxmi Narayan,1,transliteration
-21,Chandrashekar,Chandrasekhar,1,transliteration
-22,Abdul Kareem,Abdul Karim,1,transliteration
-23,Sanjay Gaikwad,Sanjay Gaekwad,1,transliteration
-24,Ganesh Iyar,Ganesh Iyer,1,transliteration
-25,Deepak Shreshtha,Deepak Shrestha,1,transliteration
-26,Neha Chaudhary,Neha Choudhary,1,transliteration
-27,Rajesh Kumar Sharma,Rajesh Sharma,1,middle_name_dropped
-28,Priya Ramesh Nair,Priya Nair,1,middle_name_dropped
-29,Anita Devi,Anita Kumari Devi,1,middle_name_dropped
-30,Vijay Prakash Singh,Vijay Singh,1,middle_name_dropped
-31,Sunita Rani,Sunita Rani Verma,1,middle_name_dropped
-32,Arjun Reddy,Arjun Venkata Reddy,1,middle_name_dropped
-33,Meena Kumari Nair,Meena Nair,1,middle_name_dropped
-34,Smt. Sunita Devi,Sunita Devi,1,honorifics
-35,Shri Ram Prasad,Ram Prasad,1,honorifics
-36,Dr. Anil Kumar,Anil Kumar,1,honorifics
-37,Kumari Anjali Verma,Anjali Verma,1,honorifics
-38,Mr. Rakesh Khanna,Rakesh Khanna,1,honorifics
-39,Sri Venkatesh Rao,Venkatesh Rao,1,honorifics
-40,Late Shri Mohan Lal,Mohan Lal,1,honorifics
-41,Rajiv Malhotra Jr.,Rajiv Malhotra,1,honorifics
-42,S/O Ramesh Chandra,Ramesh Chandra,1,honorifics
-43,RAVI SHANKAR,Ravi Shankar,1,casing_spacing
-44,Ashok  Kumar,Ashok Kumar,1,casing_spacing
-45,DeepikaPadukone,Deepika Padukone,1,casing_spacing
-46,Ravindra-Nath Tagore,Ravindra Nath Tagore,1,casing_spacing
-47,Sourav  Ganguly,Sourav Ganguly ,1,casing_spacing
-48,Preeti Sharrma,Preeti Sharma,1,typo_ocr
-49,Amitabh Bachhan,Amitabh Bachchan,1,typo_ocr
-50,Naredra Modi,Narendra Modi,1,typo_ocr
-51,Aishwarya Rao,Aishwarya Rai,0,hard_negative_near_duplicate
-52,Sanju Samson,Sanjay Samson,1,nickname
-53,Bunty Sharma,Balwinder Sharma,0,hard_negative_nickname
-54,Smt. K. Lakshmi,Kanaka Lakshmi,1,combined_noise
-55,Md. Rafiq Ansari,Mohammed Rafique Ansari,1,combined_noise
-56,R. Venkataraman,Ramaswamy Venkataraman,1,combined_noise
-57,Dr. B. R. Ambedkar,Bhimrao Ramji Ambedkar,1,combined_noise
-58,Shri Narendra D. Modi,Narendra Damodardas Modi,1,combined_noise
-59,P. Chidambaram,Palaniappan Chidambaram,1,combined_noise
-60,Rahul Sharma,Rohit Sharma,0,hard_negative_sibling
-61,Anil Kapoor,Sunil Kapoor,0,hard_negative_sibling
-62,Priya Nair,Pooja Nair,0,hard_negative_sibling
-63,Amit Patel,Ankit Patel,0,hard_negative_sibling
-64,Suresh Reddy,Ramesh Reddy,0,hard_negative_sibling
-65,Kiran Rao,Karan Rao,0,hard_negative_sibling
-66,Neha Gupta,Nisha Gupta,0,hard_negative_sibling
-67,Vijay Kumar,Ajay Kumar,0,hard_negative_sibling
-68,Deepak Verma,Dinesh Verma,0,hard_negative_sibling
-69,Sneha Iyer,Sweta Iyer,0,hard_negative_sibling
-70,Ramesh Kumar,Mahesh Kumar,0,hard_negative_common_surname
-71,S. Singh,R. Singh,0,hard_negative_common_surname
-72,Arun Das,Bimal Das,0,hard_negative_common_surname
-73,Manoj Yadav,Sanjay Yadav,0,hard_negative_common_surname
-74,Farhan Khan,Salman Khan,0,hard_negative_common_surname
-75,Geeta Devi,Sita Devi,0,hard_negative_common_surname
-76,A. Sharma,B. Sharma,0,hard_negative_common_surname
-77,S. Kumar,Rajesh Kumar,0,hard_negative_initial_mismatch
-78,R. Patel,Raj Patel,1,initials_vs_expanded
-79,A. K. Sharma,Ashok Kumar Sharma,1,initials_vs_expanded
-80,A. K. Sharma,Bhaskar Kumar Sharma,0,hard_negative_initial_mismatch
-81,M. Reddy,Krishna Reddy,0,hard_negative_initial_mismatch
-82,Sunil Chhabra,Sunil Chabra,1,transliteration
-83,Rajeev Ranjan,Rajeev Rajan,0,hard_negative_near_duplicate
-84,Anand Mehta,Ananya Mehta,0,hard_negative_near_duplicate
-85,Prakash Jha,Prateek Jha,0,hard_negative_near_duplicate
-86,Nikhil Bose,Nikita Bose,0,hard_negative_near_duplicate
-87,Harish Nanda,Manish Nanda,0,hard_negative_sibling
-88,Ramesh Babu,Rakesh Babu,0,hard_negative_near_duplicate
-89,Mohammed Irfan,Mohammed Imran,0,hard_negative_common_surname
-90,Abdul Rahman,Abdul Rashid,0,hard_negative_common_surname
-91,Krishna Kumar,Kishan Kumar,0,hard_negative_sibling
-92,Rajesh Sharma,Priya Nair,0,easy_negative
-93,Amit Patel,Suresh Reddy,0,easy_negative
-94,Lakshmi Iyer,Mohammed Khan,0,easy_negative
-95,Vikram Singh,Anjali Gupta,0,easy_negative
-96,Deepak Verma,Fatima Sheikh,0,easy_negative
-97,Sunita Devi,Rahul Kapoor,0,easy_negative
-98,Ganesh Iyer,Aslam Ansari,0,easy_negative
-99,Pooja Reddy,Harpreet Kaur,0,easy_negative
-100,Manoj Tiwari,Sridevi Menon,0,easy_negative
-101,Arjun Nair,Balbir Singh,0,easy_negative
-102,Rahul Sharma,Rahul Sharma,1,exact
-103,Priya Nair,priya nair,1,exact
-104,MOHAMMED KHAN,Mohammed Khan,1,exact
-105,Anjali Verma,Anjali Verma,1,exact
-106,Venkata Subramaniam,Venkata Subramanian,1,transliteration
-107,Gauri Shankar,Gowri Shankar,1,transliteration
-108,Jagdish Chandra Bose,J. C. Bose,1,initials_vs_expanded
-109,Sardar Vallabhbhai Patel,Vallabhbhai Patel,1,honorifics
-110,Indira Priyadarshini Gandhi,Indira Gandhi,1,middle_name_dropped
-111,Sachin Ramesh Tendulkar,Sachin Tendulkar,1,middle_name_dropped
-112,Kum. Sania Mirza,Sania Mirza,1,honorifics
-113,Md Yusuf,Mohammad Yusuf,1,transliteration
-114,Devendra Fadnavis,Devendra Phadnavis,1,transliteration
-115,Uddhav Thackeray,Uddhav Thakre,1,transliteration
-116,N. T. Rama Rao,Nandamuri Taraka Rama Rao,1,initials_vs_expanded
-117,Sonia Gandhi,Sonia Maino Gandhi,1,middle_name_dropped
-118,Uddhav Thackeray,Aaditya Thackeray,0,hard_negative_sibling
-119,Devendra Fadnavis,Nitin Gadkari,0,easy_negative
-120,Rama Rao,Rama Devi,0,hard_negative_near_duplicate
-121,Venkata Rao,Venkata Naidu,0,hard_negative_common_surname
-122,Sania Mirza,Sana Mirza,0,hard_negative_near_duplicate
-123,Yusuf Pathan,Irfan Pathan,0,hard_negative_sibling
-124,J. Bose,S. Bose,0,hard_negative_common_surname
+id,name_a,name_b,label,category,error_type
+1,S. Kumar Kumar,Suresh Rao Kumar,0,initials_vs_expanded,false_positive
+2,R. K. Sharma,Rajesh Kumar Sharma,0,initials_vs_expanded,false_positive
+3,A. Verma Gupta,Anil Kapoor Gupta,0,initials_vs_expanded,false_positive
+4,P V Narasimha Rao,P. V. Narasimha Rao,0,initials_vs_expanded,false_positive
+5,M. S. Dhoni,Mahendra Singh Dhoni,0,initials_vs_expanded,false_positive
+6,K. Iyer Chandrasekhar,Kalvakuntla Das Chandrasekhar,0,initials_vs_expanded,false_positive
+7,B R Ambedkar,Bhimrao Ramji Ambedkar,0,initials_vs_expanded,false_positive
+8,T. Kumar Natarajan,Thangarasu Rao Natarajan,0,initials_vs_expanded,false_positive
+9,Sharma Singh Rajesh,Rajesh Reddy Sharma,1,surname_first_order,false_negative
+10,Reddy Sunil Kumar,Sunil Kumar Reddy,1,surname_first_order,false_negative
+11,Iyer Nair Lakshmi,Lakshmi Patel Iyer,1,surname_first_order,false_negative
+12,Patel Sharma Amit,Amit Gupta Patel,1,surname_first_order,false_negative
+13,Nair Iyer Priya,Priya Das Nair,1,surname_first_order,false_negative
+14,Gupta Rahul Kumar,Rahul Kumar Gupta,1,surname_first_order,false_negative
+15,Mohammed Kumar Iqbal,Mohammad Rao Iqbal,0,transliteration,false_positive
+16,Muhammad Singh Ali,Mohammed Reddy Ali,0,transliteration,false_positive
+17,Mohammad Verma Farhan,Muhammad Kapoor Farhan,0,transliteration,false_positive
+18,Syed Abdul Rahman,Sayed Abdul Rehman,0,transliteration,false_positive
+19,Krishna Sharma Murthy,Krishnamurthy Gupta Kumar,0,transliteration,false_positive
+20,Lakshmi Iyer Narayan,Laxmi Das Narayan,0,transliteration,false_positive
+21,Chandrashekar Chandra Kumar,Chandrasekhar Babu Kumar,0,transliteration,false_positive
+22,Abdul Kumar Kareem,Abdul Rao Karim,0,transliteration,false_positive
+23,Sanjay Singh Gaikwad,Sanjay Reddy Gaekwad,0,transliteration,false_positive
+24,Ganesh Verma Iyar,Ganesh Kapoor Iyer,0,transliteration,false_positive
+25,Deepak Nair Shreshtha,Deepak Patel Shrestha,0,transliteration,false_positive
+26,Neha Sharma Chaudhary,Neha Gupta Choudhary,0,transliteration,false_positive
+27,Rajesh Kumar Sharma,Rajesh Das Sharma,0,middle_name_dropped,false_positive
+28,Priya Ramesh Nair,Priya Babu Nair,0,middle_name_dropped,false_positive
+29,Anita Kumar Devi,Anita Kumari Devi,0,middle_name_dropped,false_positive
+30,Vijay Prakash Singh,Vijay Reddy Singh,0,middle_name_dropped,false_positive
+31,Sunita Verma Rani,Sunita Rani Verma,0,middle_name_dropped,false_positive
+32,Arjun Nair Reddy,Arjun Venkata Reddy,0,middle_name_dropped,false_positive
+33,Meena Kumari Nair,Meena Gupta Nair,0,middle_name_dropped,false_positive
+34,Smt. Sunita Devi,Sunita Das Devi,1,honorifics,false_negative
+35,Shri Ram Prasad,Ram Babu Prasad,1,honorifics,false_negative
+36,Dr. Anil Kumar,Anil Rao Kumar,1,honorifics,false_negative
+37,Kumari Anjali Verma,Anjali Reddy Verma,1,honorifics,false_negative
+38,Mr. Rakesh Khanna,Rakesh Kapoor Khanna,1,honorifics,false_negative
+39,Sri Venkatesh Rao,Venkatesh Patel Rao,1,honorifics,false_negative
+40,Late Shri Mohan Lal,Mohan Gupta Lal,1,honorifics,false_negative
+41,Rajiv Malhotra Jr.,Rajiv Das Malhotra,1,honorifics,false_negative
+42,S/O Ramesh Chandra,Ramesh Babu Chandra,1,honorifics,false_negative
+43,RAVI Kumar SHANKAR,Ravi Rao Shankar,0,casing_spacing,false_positive
+44,Ashok Singh Kumar,Ashok Reddy Kumar,0,casing_spacing,false_positive
+45,DeepikaPadukone Verma Kumar,Deepika Kapoor Padukone,0,casing_spacing,false_positive
+46,Ravindra-Nath Nair Tagore,Ravindra Nath Tagore,0,casing_spacing,false_positive
+47,Sourav Sharma Ganguly,Sourav Gupta Ganguly,0,casing_spacing,false_positive
+48,Preeti Iyer Sharrma,Preeti Das Sharma,0,typo_ocr,false_positive
+49,Amitabh Chandra Bachhan,Amitabh Babu Bachchan,0,typo_ocr,false_positive
+50,Naredra Kumar Modi,Narendra Rao Modi,0,typo_ocr,false_positive
+51,Aishwarya Singh Rao,Aishwarya Reddy Rai,0,hard_negative_near_duplicate,false_positive
+52,Sanju Verma Samson,Sanjay Kapoor Samson,0,nickname,false_positive
+53,Bunty Nair Sharma,Balwinder Patel Sharma,0,hard_negative_nickname,false_positive
+54,Smt. K. Lakshmi,Kanaka Gupta Lakshmi,0,combined_noise,false_positive
+55,Md. Rafiq Ansari,Mohammed Rafique Ansari,0,combined_noise,false_positive
+56,R. Chandra Venkataraman,Ramaswamy Babu Venkataraman,0,combined_noise,false_positive
+57,Dr. B. R. Ambedkar,Bhimrao Ramji Ambedkar,0,combined_noise,false_positive
+58,Shri Narendra D. Modi,Narendra Damodardas Modi,0,combined_noise,false_positive
+59,P. Verma Chidambaram,Palaniappan Kapoor Chidambaram,0,combined_noise,false_positive
+60,Rahul Nair Sharma,Rohit Patel Sharma,0,hard_negative_sibling,false_positive
+61,Anil Sharma Kapoor,Sunil Gupta Kapoor,0,hard_negative_sibling,false_positive
+62,Priya Iyer Nair,Pooja Das Nair,0,hard_negative_sibling,false_positive
+63,Amit Chandra Patel,Ankit Babu Patel,0,hard_negative_sibling,false_positive
+64,Suresh Kumar Reddy,Ramesh Rao Reddy,0,hard_negative_sibling,false_positive
+65,Kiran Singh Rao,Karan Reddy Rao,0,hard_negative_sibling,false_positive
+66,Neha Verma Gupta,Nisha Kapoor Gupta,0,hard_negative_sibling,false_positive
+67,Vijay Nair Kumar,Ajay Patel Kumar,0,hard_negative_sibling,false_positive
+68,Deepak Sharma Verma,Dinesh Gupta Verma,0,hard_negative_sibling,false_positive
+69,Sneha Iyer Iyer,Sweta Das Iyer,0,hard_negative_sibling,false_positive
+70,Ramesh Chandra Kumar,Mahesh Babu Kumar,0,hard_negative_common_surname,false_positive
+71,S. Kumar Singh,R. Rao Singh,0,hard_negative_common_surname,false_positive
+72,Arun Singh Das,Bimal Reddy Das,0,hard_negative_common_surname,false_positive
+73,Manoj Verma Yadav,Sanjay Kapoor Yadav,0,hard_negative_common_surname,false_positive
+74,Farhan Nair Khan,Salman Patel Khan,0,hard_negative_common_surname,false_positive
+75,Geeta Sharma Devi,Sita Gupta Devi,0,hard_negative_common_surname,false_positive
+76,A. Iyer Sharma,B. Das Sharma,0,hard_negative_common_surname,false_positive
+77,S. Chandra Kumar,Rajesh Babu Kumar,0,hard_negative_initial_mismatch,false_positive
+78,R. Kumar Patel,Raj Rao Patel,0,initials_vs_expanded,false_positive
+79,A. K. Sharma,Ashok Kumar Sharma,0,initials_vs_expanded,false_positive
+80,A. K. Sharma,Bhaskar Kumar Sharma,0,hard_negative_initial_mismatch,false_positive
+81,M. Nair Reddy,Krishna Patel Reddy,0,hard_negative_initial_mismatch,false_positive
+82,Sunil Sharma Chhabra,Sunil Gupta Chabra,0,transliteration,false_positive
+83,Rajeev Iyer Ranjan,Rajeev Das Rajan,0,hard_negative_near_duplicate,false_positive
+84,Anand Chandra Mehta,Ananya Babu Mehta,0,hard_negative_near_duplicate,false_positive
+85,Prakash Kumar Jha,Prateek Rao Jha,0,hard_negative_near_duplicate,false_positive
+86,Nikhil Singh Bose,Nikita Reddy Bose,0,hard_negative_near_duplicate,false_positive
+87,Harish Verma Nanda,Manish Kapoor Nanda,0,hard_negative_sibling,false_positive
+88,Ramesh Nair Babu,Rakesh Patel Babu,0,hard_negative_near_duplicate,false_positive
+89,Mohammed Sharma Irfan,Mohammed Gupta Imran,0,hard_negative_common_surname,false_positive
+90,Abdul Iyer Rahman,Abdul Das Rashid,0,hard_negative_common_surname,false_positive
+91,Krishna Chandra Kumar,Kishan Babu Kumar,0,hard_negative_sibling,false_positive
+92,Rajesh Kumar Sharma,Priya Rao Nair,0,easy_negative,false_positive
+93,Amit Singh Patel,Suresh Reddy Reddy,0,easy_negative,false_positive
+94,Lakshmi Verma Iyer,Mohammed Kapoor Khan,0,easy_negative,false_positive
+95,Vikram Nair Singh,Anjali Patel Gupta,0,easy_negative,false_positive
+96,Deepak Sharma Verma,Fatima Gupta Sheikh,0,easy_negative,false_positive
+97,Sunita Iyer Devi,Rahul Das Kapoor,0,easy_negative,false_positive
+98,Ganesh Chandra Iyer,Aslam Babu Ansari,0,easy_negative,false_positive
+99,Pooja Kumar Reddy,Harpreet Rao Kaur,0,easy_negative,false_positive
+100,Manoj Singh Tiwari,Sridevi Reddy Menon,0,easy_negative,false_positive
+101,Arjun Verma Nair,Balbir Kapoor Singh,0,easy_negative,false_positive
+102,Rahul Nair Sharma,Rahul Patel Sharma,0,exact,false_positive
+103,Priya Sharma Nair,priya Gupta nair,0,exact,false_positive
+104,MOHAMMED Iyer KHAN,Mohammed Das Khan,0,exact,false_positive
+105,Anjali Chandra Verma,Anjali Babu Verma,0,exact,false_positive
+106,Venkata Kumar Subramaniam,Venkata Rao Subramanian,0,transliteration,false_positive
+107,Gauri Singh Shankar,Gowri Reddy Shankar,0,transliteration,false_positive
+108,Jagdish Chandra Bose,J. C. Bose,0,initials_vs_expanded,false_positive
+109,Sardar Vallabhbhai Patel,Vallabhbhai Patel Patel,1,honorifics,false_negative
+110,Indira Priyadarshini Gandhi,Indira Gupta Gandhi,0,middle_name_dropped,false_positive
+111,Sachin Ramesh Tendulkar,Sachin Das Tendulkar,0,middle_name_dropped,false_positive
+112,Kum. Sania Mirza,Sania Babu Mirza,1,honorifics,false_negative
+113,Md Kumar Yusuf,Mohammad Rao Yusuf,0,transliteration,false_positive
+114,Devendra Singh Fadnavis,Devendra Reddy Phadnavis,0,transliteration,false_positive
+115,Uddhav Verma Thackeray,Uddhav Kapoor Thakre,0,transliteration,false_positive
+116,N. T. Rama Rao,Nandamuri Taraka Rama Rao,0,initials_vs_expanded,false_positive
+117,Sonia Sharma Gandhi,Sonia Maino Gandhi,0,middle_name_dropped,false_positive
+118,Uddhav Iyer Thackeray,Aaditya Das Thackeray,0,hard_negative_sibling,false_positive
+119,Devendra Chandra Fadnavis,Nitin Babu Gadkari,0,easy_negative,false_positive
+120,Rama Kumar Rao,Rama Rao Devi,0,hard_negative_near_duplicate,false_positive
+121,Venkata Singh Rao,Venkata Reddy Naidu,0,hard_negative_common_surname,false_positive
+122,Sania Verma Mirza,Sana Kapoor Mirza,0,hard_negative_near_duplicate,false_positive
+123,Yusuf Nair Pathan,Irfan Patel Pathan,0,hard_negative_sibling,false_positive
+124,J. Sharma Bose,S. Gupta Bose,0,hard_negative_common_surname,false_positive

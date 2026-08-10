@@ -63,6 +63,7 @@ function loadDataset() {
     b: r[idx('name_b')],
     label: Number(r[idx('label')]),
     category: r[idx('category')],
+    errorType: r[idx('error_type')],
   }));
 }
 
@@ -124,14 +125,14 @@ function writeResults(data, results) {
 
   // predictions.csv — full audit trail
   const scoreCols = results.map((r) => r.matcher.key);
-  const header = ['id', 'name_a', 'name_b', 'label', 'category',
+  const header = ['id', 'name_a', 'name_b', 'label', 'category', 'error_type',
     ...scoreCols.flatMap((k) => [`${k}_score`, `${k}_pred`])].join(',');
   const esc = (v) => {
     const s = String(v);
     return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
   };
   const lines = data.map((row, i) => {
-    const cells = [row.id, esc(row.a), esc(row.b), row.label, esc(row.category)];
+    const cells = [row.id, esc(row.a), esc(row.b), row.label, esc(row.category), esc(row.errorType)];
     for (const r of results) {
       const pr = r.metrics.perRow[i];
       cells.push(pr.score.toFixed(4), pr.pred);

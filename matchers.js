@@ -315,10 +315,10 @@ function kycSmartMatch(nameA, nameB) {
 // = safer for KYC). See NOTES.md for the sweep and the overfitting caveat.
 // Score >= threshold => predicted "match".
 const MATCHERS = [
-  { key: 'levenshtein', label: 'Levenshtein ratio', fn: levenshteinRatio, threshold: 0.92 },
-  { key: 'jaroWinkler', label: 'Jaro-Winkler', fn: jaroWinkler, threshold: 0.915 },
+  // { key: 'levenshtein', label: 'Levenshtein ratio', fn: levenshteinRatio, threshold: 0.92 },
+  // { key: 'jaroWinkler', label: 'Jaro-Winkler', fn: jaroWinkler, threshold: 0.915 },
   { key: 'tokenSet', label: 'Token Set ratio', fn: tokenSetRatio, threshold: 0.925 },
-  { key: 'kycSmart', label: 'KYC Smart Match', fn: kycSmartMatch, threshold: 0.90 },
+  // { key: 'kycSmart', label: 'KYC Smart Match', fn: kycSmartMatch, threshold: 0.90 },
 ];
 
 // Operational two-band policy for the recommended matcher (kycSmart). Between
