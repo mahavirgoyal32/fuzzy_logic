@@ -19,8 +19,38 @@ const {
   MATCHERS,
   REVIEW_BAND,
 } = require('./matchers');
+const { PAIRS } = require('./generateDataset');
 
 const KYC_THRESHOLD = MATCHERS.find((m) => m.key === 'kycSmart').threshold;
+
+function hasMiddleName(name) {
+  return String(name).trim().split(/\s+/).filter(Boolean).length >= 3;
+}
+
+test('dataset labels only surname-first and honorific/suffix variants as matches', () => {
+  const positivePairs = PAIRS.filter(([, , label]) => label === 1);
+  assert.ok(positivePairs.length > 0);
+  assert.ok(positivePairs.every(([, , , category]) =>
+    category === 'surname_first_order' || category === 'honorifics'
+  ));
+
+  const nonMatchPairs = PAIRS.filter(([, , label]) => label === 0);
+  assert.ok(nonMatchPairs.length > 0);
+  assert.ok(nonMatchPairs.every(([, , , category]) =>
+    category !== 'surname_first_order' && category !== 'honorifics'
+  ));
+});
+
+test('dataset includes middle-name variants for most rows', () => {
+  const middleNamePairs = PAIRS.filter(([nameA, nameB]) =>
+    hasMiddleName(nameA) || hasMiddleName(nameB)
+  );
+  assert.ok(middleNamePairs.length / PAIRS.length >= 0.8);
+});
+
+test('dataset rows include explicit false-positive or false-negative categories', () => {
+  assert.ok(PAIRS.every((row) => row[4] === 'false_negative' || row[4] === 'false_positive'));
+});
 
 test('tokenize strips honorifics and punctuation', () => {
   assert.deepStrictEqual(tokenize('Smt. Sunita Devi'), ['sunita', 'devi']);

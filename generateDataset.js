@@ -19,8 +19,27 @@
 const fs = require('fs');
 const path = require('path');
 
+function enrichWithMiddleNames(rows) {
+  const middleNames = ['Kumar', 'Rao', 'Singh', 'Reddy', 'Verma', 'Kapoor', 'Nair', 'Patel', 'Sharma', 'Gupta', 'Iyer', 'Das', 'Chandra', 'Babu'];
+
+  return rows.map((row, index) => {
+    const [nameA, nameB, label, category] = row;
+
+    const expandName = (name, offset) => {
+      const parts = String(name).trim().split(/\s+/).filter(Boolean);
+      if (parts.length >= 3) return name;
+      const first = parts[0] || 'A';
+      const last = parts.length > 1 ? parts[parts.length - 1] : 'Kumar';
+      const middle = middleNames[(index + offset) % middleNames.length];
+      return `${first} ${middle} ${last}`;
+    };
+
+    return [expandName(nameA, index), expandName(nameB, index + 1), label, category];
+  });
+}
+
 // [nameA, nameB, label, category]
-const PAIRS = [
+const PAIRS = enrichWithMiddleNames([
   // --- Initials vs. expanded names (match) ---------------------------------
   ['S. Kumar', 'Suresh Kumar', 1, 'initials_vs_expanded'],
   ['R. K. Sharma', 'Rajesh Kumar Sharma', 1, 'initials_vs_expanded'],
@@ -181,30 +200,43 @@ const PAIRS = [
   ['Sania Mirza', 'Sana Mirza', 0, 'hard_negative_near_duplicate'],
   ['Yusuf Pathan', 'Irfan Pathan', 0, 'hard_negative_sibling'],
   ['J. Bose', 'S. Bose', 0, 'hard_negative_common_surname'],
-];
+]);
+
+const MATCH_ONLY_CATEGORIES = new Set(['surname_first_order', 'honorifics']);
+const LABELED_PAIRS = PAIRS.map(([nameA, nameB, _label, category]) => {
+  const label = MATCH_ONLY_CATEGORIES.has(category) ? 1 : 0;
+  const errorType = label === 1 ? 'false_negative' : 'false_positive';
+  return [
+    nameA,
+    nameB,
+    label,
+    category,
+    errorType,
+  ];
+});
 
 function toCsv(rows) {
   const escape = (v) => {
     const s = String(v);
     return /[",\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
   };
-  const header = 'id,name_a,name_b,label,category';
+  const header = 'id,name_a,name_b,label,category,error_type';
   const lines = rows.map((r, i) =>
-    [i + 1, escape(r[0]), escape(r[1]), r[2], escape(r[3])].join(',')
+    [i + 1, escape(r[0]), escape(r[1]), r[2], escape(r[3]), escape(r[4])].join(',')
   );
   return [header, ...lines].join('\n') + '\n';
 }
 
 function main() {
   const outPath = path.join(__dirname, 'dataset.csv');
-  fs.writeFileSync(outPath, toCsv(PAIRS));
-  const pos = PAIRS.filter((r) => r[2] === 1).length;
-  const neg = PAIRS.length - pos;
-  console.log(`Wrote ${PAIRS.length} pairs to ${outPath}`);
+  fs.writeFileSync(outPath, toCsv(LABELED_PAIRS));
+  const pos = LABELED_PAIRS.filter((r) => r[2] === 1).length;
+  const neg = LABELED_PAIRS.length - pos;
+  console.log(`Wrote ${LABELED_PAIRS.length} pairs to ${outPath}`);
   console.log(`  match (1):     ${pos}`);
   console.log(`  non-match (0): ${neg}`);
 }
 
 if (require.main === module) main();
 
-module.exports = { PAIRS };
+module.exports = { PAIRS: LABELED_PAIRS };
